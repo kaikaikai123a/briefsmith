@@ -1,6 +1,6 @@
 # BriefSmith — a research-brief agent on the OpenMinion 0.1 SDK
 
-**Cortensor Hackathon #5 entry (draft — not yet submitted).**
+**Cortensor Hackathon #5 entry.**
 
 BriefSmith turns a folder of local source notes into a structured research
 brief. Give it a topic and a directory of Markdown/text notes; the agent
@@ -100,11 +100,13 @@ make the demo self-contained; point `--sources` at any folder of your own
 
 ## Demo
 
-_TODO: link the 1–5 minute demo video here once recorded (see
-NOTES.md for the shot outline). A real-model run is already verified
-locally with Ollama + qwen2.5:3b-instruct — tool calls confirmed in
-the SDK's telemetry store and a source-grounded sample brief in
-`briefs/` — see NOTES.md, "Real-model verification"._
+Demo video (2:58, replay of the verified real-model run):
+[demo/briefsmith-demo.mp4](demo/briefsmith-demo.mp4) — also embedded in the
+repo file view. It walks through the sources, the run's tool calls
+(`list_sources` ×1, `read_source` ×3, from the SDK telemetry store), the
+generated brief, and one honest limitation (citation format with a 3B
+local model). The run itself was verified locally with Ollama +
+qwen2.5:3b-instruct — see NOTES.md, "Real-model verification".
 
 ## Building Blocks Tested / What We Learned
 
